@@ -30,13 +30,14 @@
 | `baths`         | integer   | not null, indexed              |
 | `price`         | integer   | not null, indexed              |
 | `date_available`| date      | not null, indexed              |
+| `lease_length`  | string    | indexed                        |
 | `sale`          | boolean   | not null                       |
 | `rent`          | boolean   | not null                       |
 | `owner_id`      | integer   | not null, indexed, foreign_key |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`.   | datetime  | not null                       |
 
-* index on `owner_id`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`
+* index on `owner_id`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`, `lease_length`
 * index on `[latitude, longitude], unique: true` 
 * `sale, default: false
 * `owner_id` belongs_to `user`
