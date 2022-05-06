@@ -1,0 +1,54 @@
+# Postgres Database Schema
+
+## Users
+
+| Column Name       | Data Type | Details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* has many `favorites`
+* has many `listings`
+
+## Listings
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `address`    | string    | not null, indexed, unique      |
+| `latitude`   | float     | not null, indexed              |
+| `longitude`  | float     | not null, indexed              |
+| `beds`       | integer   | not null, indexed              |
+| `baths`      | integer   | not null, indexed              |
+| `price`      | integer   | not null, indexed              |
+| `sale`       | boolean   | not null                       |
+| `rent`       | boolean   | not null                       |
+| `owner_id`   | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `owner_id`, `bed`, `baths`, `price`
+* index on `[latitude, longitude]`, unique: true 
+* `sale, default: false
+* `owner_id` belongs_to `user`
+
+## Favorites
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign_key |
+| `home_id`    | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `user_id`
+* index on `[:home_id, :user_id], unique: true`
+* `user_id` belongs_to `user`
+* `home_id` belongs_to `listing`
