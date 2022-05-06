@@ -18,23 +18,26 @@
 
 ## Listings
 
-| Column Name  | Data Type | Details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `address`    | string    | not null, indexed, unique      |
-| `latitude`   | float     | not null, indexed              |
-| `longitude`  | float     | not null, indexed              |
-| `beds`       | integer   | not null, indexed              |
-| `baths`      | integer   | not null, indexed              |
-| `price`      | integer   | not null, indexed              |
-| `sale`       | boolean   | not null                       |
-| `rent`       | boolean   | not null                       |
-| `owner_id`   | integer   | not null, indexed, foreign_key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `address`       | string    | not null, indexed, unique      |
+| `city`          | string    | not null, indexed              |
+| `zip_code`      | integer   | not null, indexed              |
+| `latitude`      | float     | not null, indexed              |
+| `longitude`     | float     | not null, indexed              |
+| `beds`          | integer   | not null, indexed              |
+| `baths`         | integer   | not null, indexed              |
+| `price`         | integer   | not null, indexed              |
+| `date_available`| date      | not null, indexed              |
+| `sale`          | boolean   | not null                       |
+| `rent`          | boolean   | not null                       |
+| `owner_id`      | integer   | not null, indexed, foreign_key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`.   | datetime  | not null                       |
 
-* index on `owner_id`, `bed`, `baths`, `price`
-* index on `[latitude, longitude]`, unique: true 
+* index on `owner_id`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`
+* index on `[latitude, longitude], unique: true` 
 * `sale, default: false
 * `owner_id` belongs_to `user`
 
