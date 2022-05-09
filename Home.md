@@ -7,6 +7,6 @@ Welcome to the Chillow wiki!
 
 * [MVP list](https://github.com/hyunbink/Chillow/wiki/MVP-list)
 * [Schema](https://github.com/hyunbink/Chillow/wiki/Schema)
-* [Sample State](#)
+* [Sample State](https://github.com/hyunbink/Chillow/wiki/Sample-State)
 * [Frontend routes and components](#)
 * [Backend routes](#)
