@@ -4,7 +4,7 @@
 * `/login` - `SessionForm`
 * `/signup` - `SessionForm`
 * `/listings` - `ListingsIndex`
-> asdf
+* * asdf
 * `/listings/rent` - listings for rent map and listing
 * `/listings/buy` - listings to buy map and listing
 * `/listings/new` - create a listings
