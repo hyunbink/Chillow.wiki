@@ -33,7 +33,6 @@
 | `baths`         | integer   | not null, indexed              |
 | `rent-price`    | integer   | not null, indexed              |
 | `sale-price`    | integer   | not null, indexed              |
-| `date_available`| date      | not null, indexed              |
 | `lease_length`  | integer   | not null, indexed              |
 | `sale`          | boolean   | not null                       |
 | `rent`          | boolean   | not null                       |
