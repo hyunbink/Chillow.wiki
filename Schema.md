@@ -47,12 +47,12 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, indexed, foreign_key |
+| `user_ids`   | integer   | not null, indexed, foreign_key |
 | `listing_id` | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on `user_id`
+* index on `user_ids` and `listing_id`
 * index on `[:home_id, :user_id], unique: true`
 * `user_id` belongs_to `user`
 * `listing_id` belongs_to `listing`
