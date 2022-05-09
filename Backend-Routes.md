@@ -23,5 +23,7 @@
 
 ## `favorites`
 
-* `POST /api/homes/:listings_id/saves` - favorite a listing
-* `DELETE /api/homes/:listings_id/saves` - un-favorite a listing
+* `POST /api/listings` - favorite a listing
+* `DELETE /api/listings/:id` - un-favorite a listing
+
+Note: favorites does not include a `GET` route because we will have these routes render the `api/listings/show.json.jbuilder` view. [Sample State](https://github.com/hyunbink/Chillow/wiki/Sample-State)
