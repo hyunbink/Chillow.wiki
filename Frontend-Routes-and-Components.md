@@ -10,7 +10,7 @@
   * `ListingsIndex`
 * `/listings/new`
   * `ListingsForm`
-* `/listings/:homeId`
+* `/listings/:listingsId`
   * `ListingsShow`
-* `/listings/:homeId/edit`
+* `/listings/:listingsId/edit`
   * `ListingsForm`
