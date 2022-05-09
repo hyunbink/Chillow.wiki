@@ -3,9 +3,10 @@
     listings: {
       1: {
         id: 1,
+        type: "house",
         address: "5115 Challenger Ave",
         city: "Bakersfield",
-        zip_code: "93312",
+        zip_code: 93312,
         state: "CA",
         latitude: 35.40634,
         longitude: -119.13391,
@@ -22,9 +23,10 @@
       },
       2: {
         id: 1,
+        type: "house",
         address: "4327 Vaughn Ave",
         city: "Merced",
-        zip_code: "95341",
+        zip_code: 95341,
         state: "CA",
         latitude: 37.29859,
         longitude: -120.56535,
