@@ -24,6 +24,7 @@
 | `address`       | string    | not null, indexed, unique      |
 | `city`          | string    | not null, indexed              |
 | `zip_code`      | integer   | not null, indexed              |
+| `state`         | string    | not null, indexed              |
 | `latitude`      | float     | not null, indexed              |
 | `longitude`     | float     | not null, indexed              |
 | `sqft`          | integer   | not null, indexed              |
@@ -38,7 +39,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`.   | datetime  | not null                       |
 
-* index on `owner_id`, `sqft`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`, `lease_length`
+* index on `owner_id`, `state`, `sqft`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`, `lease_length`
 * index on `[latitude, longitude], unique: true` 
 * `sale, default: false
 * `owner_id` belongs_to `user`
