@@ -1,6 +1,7 @@
 # Frontend Routes and Components
 
-* `/` - `splash`
+* `/`
+  * `splash`
 * `/login`
   * `SessionForm`
 * `/signup`
