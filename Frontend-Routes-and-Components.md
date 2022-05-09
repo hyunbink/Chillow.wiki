@@ -11,6 +11,6 @@
 * `/listings/new`
   * `ListingsForm`
 * `/listings/:homeId`
-  * `Listings/show`
+  * `ListingsShow`
 * `/listings/:homeId/edit`
-  * `Listings/Form`
+  * `ListingsForm`
