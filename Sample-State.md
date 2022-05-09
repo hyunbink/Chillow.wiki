@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     listings: {
       1: {
@@ -75,4 +75,4 @@
     search: ["Address is out of bounds or doesn't exist"]
   },
   session: { currentUserId: 11 }
-}
+}`
