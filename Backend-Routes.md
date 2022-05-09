@@ -1,19 +1,21 @@
-# HTML
+# Backend Routes
+
+## HTML
 
 * `GET / StaticPagesController#root`
 
-# API Endpoints
+## API Endpoints
 
-## `users`
+### `users`
 
 * `POST /api/users` - sign up
 
-## `session`
+### `session`
 
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-## `listings`
+### `listings`
 
 * `GET /api/listings` - returns relevant listings (filtered by data/params)
 * `GET /api/listings/:id` - returns listing
@@ -21,7 +23,7 @@
 * `PATCH /api/listings/:id` - edit a listing
 * `DELETE /api/listings/:id` - remove a listing
 
-## `favorites`
+### `favorites`
 
 * `POST /api/listings` - favorite a listing
 * `DELETE /api/listings/:id` - un-favorite a listing
