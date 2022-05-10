@@ -8,6 +8,6 @@
   * `ListingsForm`
 * `/listings/:listingsId`
   * `ListingsShow`
-  * `ListingsForm` - to edit
+  * `ListingsForm` - to edit/delete
 
 Note: sign in and sign up will utilize a modal
