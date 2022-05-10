@@ -2,10 +2,6 @@
 
 * `/`
   * `splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
 * `/listings`
   * `ListingsIndex`
 * `/listings/new`
@@ -14,3 +10,6 @@
   * `ListingsShow`
 * `/listings/:listingsId/edit`
   * `ListingsForm`
+
+
+Note: sign in and sign up will utilize a modal
