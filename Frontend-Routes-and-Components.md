@@ -1,7 +1,7 @@
 # Frontend Routes and Components
 
 * `/`
-  * `splash`
+  * `Splash`
 * `/listings`
   * `ListingsIndex`
 * `/listings/new`
