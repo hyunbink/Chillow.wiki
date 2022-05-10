@@ -77,5 +77,5 @@
     listingsForm: ["listing information cannot be blank"],
     search: ["Address is out of bounds or doesn't exist"]
   },
-  session: { currentUserId: 11 }
+  session: { currentUserId: 25 }
 }
