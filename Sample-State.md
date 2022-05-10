@@ -58,12 +58,12 @@
     favorites: {
       1: {
         id: 1,
-        user_ids: [25],
+        user_ids: 25,
         listing_id: 1
       },
       2: {
-        id: 1,
-        user_id: [],
+        id: 2,
+        user_id: 25,
         listing_id: 2
       }
     },
