@@ -21,8 +21,7 @@
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
-| `type`          | string    | not null, indexed              |
-| `address`       | string    | not null, indexed, unique      |
+| `street`        | string    | not null, indexed, unique      |
 | `city`          | string    | not null, indexed              |
 | `zip_code`      | integer   | not null, indexed              |
 | `state`         | string    | not null, indexed              |
@@ -31,16 +30,12 @@
 | `sqft`          | integer   | not null, indexed              |
 | `beds`          | integer   | not null, indexed              |
 | `baths`         | integer   | not null, indexed              |
-| `rent-price`    | integer   | not null, indexed              |
-| `sale-price`    | integer   | not null, indexed              |
-| `lease_length`  | integer   | not null, indexed              |
-| `sale`          | boolean   | not null                       |
-| `rent`          | boolean   | not null                       |
+| `price`         | integer   | not null, indexed              |
 | `owner_id`      | integer   | not null, indexed, foreign_key |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`.   | datetime  | not null                       |
 
-* index on `owner_id`, `type`, `state`, `sqft`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`, `lease_length`
+* index on `owner_id`, `state`, `sqft`, `bed`, `baths`, `price`, `date_available`, `city`, `zip_code`
 * index on `[latitude, longitude], unique: true` 
 * `sale, default: false
 * `owner_id` belongs_to `user`
