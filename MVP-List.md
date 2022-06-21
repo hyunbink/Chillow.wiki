@@ -19,9 +19,9 @@ Chillow, a Zillow clone, is an application to find homes to buy, rent, or sell. 
 ## 5. Search Engine Optimization (05/24/2022, 2 days)
 * Users can filter property listings via search
 
-## 6. User Favorites (05/26/2022, 1 day)
-* Logged in users can save/favorite property listings
-* Saved/favorited property listings will appear on the map and listing with favorited-icon
+## 6. User Saves (05/26/2022, 1 day)
+* Logged in users can save property listings
+* Saved property listings will appear on the map and listing with saved-icon
 
 ## 7. Production README (05/27/2022, 0.5 days)  
 
